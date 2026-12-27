@@ -1,0 +1,45 @@
+name: money_savers
+description: "Offline money management app. All data stays on the device."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.8
+
+  # Image picking
+  image_picker: ^1.0.5
+
+  # Local storage: preferences for UI settings, secure storage for money data.
+  shared_preferences: ^2.2.2
+  flutter_secure_storage: ^9.2.2
+  crypto: ^3.0.7
+
+  # Backup export / import
+  share_plus: ^10.0.0
+  file_picker: ^8.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/Icons_Money.png"
+  adaptive_icon_background: "#0A0E17"
+  adaptive_icon_foreground: "assets/images/Icons_Money_fg.png"
+
+flutter:
+  uses-material-design: true

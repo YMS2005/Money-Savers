@@ -1,0 +1,13 @@
+# Copy this file to key.properties and fill in your own values.
+#
+# Create the keystore first (keep the .jks file outside the project):
+#   keytool -genkey -v -keystore "%USERPROFILE%\keys\money-savers.jks" ^
+#     -keyalg RSA -keysize 2048 -validity 10000 -alias money-savers
+#
+# On Windows use forward slashes or escaped backslashes in storeFile.
+# Never share this file or the .jks: anyone with them can publish as you.
+
+storePassword=your-store-password
+keyPassword=your-key-password
+keyAlias=money-savers
+storeFile=C:/Users/YOU/keys/money-savers.jks
