@@ -1,17 +1,44 @@
-# frontend
+# Money Savers
 
-A new Flutter project.
+An offline money management app built with Flutter. Data stays on the device, with no backend or API.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Track one-time and recurring expenses
+- Deposit to and withdraw from savings
+- Set a salary and monthly budget
+- View spending statistics
+- Lock the app with a PIN
+- Export and import backups
+- English and Arabic, with a configurable currency symbol
+- Dark theme
 
-A few resources to get you started if this is your first Flutter project:
+## Storage
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Salary, expenses, savings, budget and the PIN hash use `flutter_secure_storage`.
+- Profile details and preferences use `shared_preferences`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run
+
+Requires Flutter with Dart SDK `^3.11.4`.
+
+```bash
+git clone https://github.com/YMS2005/Money-Savers
+cd Money-Savers
+flutter pub get
+flutter run
+```
+
+## Test
+
+```bash
+flutter test
+```
+
+## Build for Android
+
+```bash
+flutter build apk --release
+```
+
+For release signing, see `android/key.properties.example`.
